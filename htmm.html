@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <link href="https://www.nerdfonts.com/assets/css/webfont.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Word Trainer</title>
+    <link rel="stylesheet" href="cs.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <div id="start-screen" class="screen">
+            <h2>квіз програмування</h2>
+            <p style="margin-bottom: 5px; color: #006837; font-weight: bold;">виберіть важкість:</p>
+            <div id="topic-selection">
+                <button class="topic-btn" data-topic="basics">легко</button>
+                <button class="topic-btn" data-topic="phrases">середньо</button>
+                <button class="topic-btn" data-topic="literature">важко</button>
+            </div>
+        </div>
+
+        <div id="quiz-screen" class="screen hide ">
+            <div class="header">
+                <span id="timer">Час: 15</span>
+                <span id="score-display">Бали: 0</span>
+            </div>
+            <h2 id="question-text">Запитання 1</h2>
+            <div id="answers-container">
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen hide">
+            <!-- Блок з результатом -->
+            <h2>Квіз завершено!</h2>
+            <p class="result-text"></p>
+            <button id="restart-btn">Спробувати ще</button>
+        </div>
+    </div>
+    <script src="scrpt.js"></script>
+</body>
+
+</html>
